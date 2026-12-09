@@ -957,7 +957,7 @@ if (!gym) {
 
 # Weekly SEO Article Automation - 2026-12-09 Run
 
-**Status:** Three weekly articles and unbranded hero images created; validation and publication status recorded below.
+**Status:** Three weekly articles and unbranded hero images validated, pushed to `main`, and verified live.
 
 ## Weekly Article Set
 
@@ -976,6 +976,7 @@ if (!gym) {
 ## Validation and Publication
 
 - Frontmatter limits, article counts, internal blog links, prohibited-source scan, affiliate rendering, hero dimensions, rendered titles, FAQ schema, `git diff --check`, and the network-enabled `npm run build` passed. The build included 779 gyms and all three new article routes.
-- Git commit, push, and production verification are pending below.
+- Content/docs commit: `159dc92` (`Add weekly climbing SEO articles`). The push to `origin/main` succeeded.
+- Production returned HTTP 200 with the expected titles for `/blog/climbing-training-board-climbro/`, `/blog/heel-hook-climbing/`, and `/blog/dead-hangs-climbing/`.
 
 ---
