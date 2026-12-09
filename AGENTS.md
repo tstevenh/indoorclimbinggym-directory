@@ -954,3 +954,28 @@ if (!gym) {
 
 **Last Updated:** 2026-03-17 (blog title-tag strategy updated; Climbro blog metadata optimized)
 **Status:** Production-ready with hybrid rendering approach
+
+# Weekly SEO Article Automation - 2026-12-09 Run
+
+**Status:** Three weekly articles and unbranded hero images created; validation and publication status recorded below.
+
+## Weekly Article Set
+
+- Climbro affiliate: `climbing-training-board-climbro.mdx` targets `climbing training board` (US monthly volume 480, KD 7).
+- General climbing: `heel-hook-climbing.mdx` targets `heel hook` (US monthly volume 4,400, KD 0).
+- Training bridge: `dead-hangs-climbing.mdx` targets `dead hangs` (US monthly volume 18,100, KD 14).
+
+## Compliance and Editorial Notes
+
+- Topic selection inventoried 100 existing blog files and relevant public routes before drafting. Angles were separated from the existing fingerboard, grip-test, pull-up, footwork, and general technique coverage.
+- Climbro statements use only `/Users/tsth/Coding/rockclimbing/data-for-website/Affiliate-climbro/climbro_official_claims.md`. No unsupported price, warranty, app, trial/rental, medical, performance, or hands-on-testing claim was added.
+- The affiliate article routes methodology questions through internal Climbro explainers before tracked Mini, Pro, rental, shop, and 30-day-trial paths. The dead-hang bridge routes readers to internal measurement and buyer explainers through `ClimbroAffiliateBlock.astro`.
+- Non-Climbro support uses PubMed/PMC climbing research, including hangboard interventions, climbing-specific strength testing, climbing biomechanics, and knee-injury literature. Climbing Business Journal is neither cited nor linked.
+- Three built-in generated 1200x675 hero images were visually inspected. They contain no visible brand names, logos, trademarks, readable text, watermarks, branded signage, branded clothing marks, branded product marks, or Climbro branding.
+
+## Validation and Publication
+
+- Frontmatter limits, article counts, internal blog links, prohibited-source scan, affiliate rendering, hero dimensions, rendered titles, FAQ schema, `git diff --check`, and the network-enabled `npm run build` passed. The build included 779 gyms and all three new article routes.
+- Git commit, push, and production verification are pending below.
+
+---
